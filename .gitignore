@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Django media (user-uploaded files)
+media/
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# VSCode or JetBrains IDE files (optional)
+.vscode/
+.idea/
+
+# Docker system files (optional, if any)
+*.pid
+
+# Mac/Linux system files
+.DS_Store
